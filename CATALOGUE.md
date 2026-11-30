@@ -52,6 +52,7 @@ plus targeted follow-up fetches. Generated 2026-06-02.
 ### 🔴 Line 1 — Literature & Evidence
 - ✅ BioMCP (lit federation: PubMed/PubTator3/Europe PMC/Semantic Scholar) — genomoncology/biomcp
 - 📇 PubMed MCPs — andybrandt-mcp-simple-pubmed · grll-pubmedmcp
+- 📇 PubMed MCP (cyanheads) — cyanheads/pubmed-mcp-server (TypeScript; PubMed+Europe PMC, full text via Unpaywall, MeSH)
 - 📇 Google Scholar MCP — JackKuo666-Google-Scholar-MCP-Server
 - ✅ Marketplace: PubMed (no-auth), Wiley Scholar Gateway, Consensus — anthropics/life-sciences
 - 🌐 Europe PMC API · Semantic Scholar API (both public; ⚠️ standalone MCPs not separately confirmed)
@@ -69,6 +70,9 @@ plus targeted follow-up fetches. Generated 2026-06-02.
 - 📇 BioThings (MyGene/MyVariant) — Augmented-Nature-BioThings-MCP-Server · longevity-genie-biothings-mcp
 - 📇 InterPro — bio-mcp-interpro · 📇 RNAcentral — RNAcentral-rnacentral-mcp-server · 📇 PDBe structures — PDBeurope-PDBe-MCP-Servers
 - 📇 Cellosaurus cell lines — biocontext-ai-unofficial-cellosaurus-mcp · 📇 BioStudies — EBIBioStudies-biostudies-mcp-server
+- 📇 Chorus (Pinello lab) — pinellolab/chorus (nine deep-learning genomics oracles: Enformer, AlphaGenome; variant effect prediction via MCP)
+- 📇 GrEBI (EBI) — EBISPOT/GrEBI (HPC pipeline + MCP for LLM-mediated biomedical data integration, ontologies, knowledge graphs)
+- 📇 VCFclick — nuin/vcfclick (VCF database with ClickHouse + DuckDB; natural-language MCP layer for variant queries)
 - 🌐 GDC/TCGA API (incl. /analysis/survival) — gdc.cancer.gov/developers (⚠️ no GDC MCP found)
 - 🌐 No-MCP-verified but public: UCSC, dbSNP/dbVar, ENCODE (use via API/browser)
 
@@ -102,7 +106,8 @@ plus targeted follow-up fetches. Generated 2026-06-02.
 
 ### 🟤 Line 7 — Writing & Publishing
 - ✅ Local skills (scientific-writer suite, etc.) — already live. No new MCPs needed here.
-- 🌐 Reference mgmt: Zotero, Overleaf (⚠️ community MCPs exist generically; confirm before wiring)
+- 📇 Zotero MCP — 54yyyu/zotero-mcp (6K+ stars; connects Zotero library to Claude — search, discuss papers, semantic search, citations)
+- 🌐 Reference mgmt: Overleaf (⚠️ community MCPs exist generically; confirm before wiring)
 
 ### ⚪ Line 8 — Orchestration & Lab Ops
 - ✅ Claude for Life Sciences marketplace — anthropics/life-sciences (install channel)

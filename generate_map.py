@@ -76,6 +76,7 @@ STATIONS = {
   "researchlookup":S("research-lookup","lit","live","Fast current-research lookup (Parallel/Perplexity) for facts & papers.","Skill: claude-scientific-writer:research-lookup."),
   "pubmedmcp":    S("PubMed MCP","lit","registry","Standalone PubMed search/fetch over MCP.","MCP: andybrandt/mcp-simple-pubmed or grll/pubmedmcp — confirm repo, add to config."),
   "gscholar":     S("Google Scholar MCP","lit","registry","Scholar search over MCP (no official API; scrapes).","MCP: JackKuo666/Google-Scholar-MCP-Server — confirm repo."),
+  "cyanheadspubmed": S("PubMed MCP (cyanheads)","lit","registry","PubMed/Europe PMC search + full text via PMC/Unpaywall; MeSH, citations.","MCP: cyanheads/pubmed-mcp-server — TypeScript, STDIO or Streamable HTTP.","https://github.com/cyanheads/pubmed-mcp-server"),
   "wiley":        S("Wiley Scholar Gateway","lit","verified","Wiley full-text scholarly gateway (marketplace remote MCP).","Install via /plugin marketplace add anthropics/life-sciences."),
 
   # ====================================================== Genomic 🟢
@@ -106,6 +107,9 @@ STATIONS = {
   "cellosaurus":  S("Cellosaurus MCP","gen","registry","Cell-line knowledge resource.","MCP: biocontext-ai/unofficial-cellosaurus-mcp."),
   "biostudies":   S("BioStudies MCP","gen","registry","EBI BioStudies datasets & supplementary data.","MCP: EBIBioStudies/biostudies-mcp-server — confirm repo."),
   "gwas":         S("GWAS Catalog MCP","gen","registry","GWAS associations (also inside BioMCP).","MCP: koido/gwas-catalog-mcp — confirm repo."),
+  "chorus":       S("Chorus","gen","registry","Nine genomic deep-learning oracles — Enformer, AlphaGenome, variant effect prediction.","MCP: pinellolab/chorus — Python, MCP server for regulatory-genomics inference.","https://github.com/pinellolab/chorus"),
+  "grebi":        S("GrEBI (EBI)","gen","registry","EBI HPC pipeline + MCP for LLM-mediated biomedical data integration via knowledge graphs.","MCP: EBISPOT/GrEBI — official EBI project, ontologies & Neo4j backend.","https://github.com/EBISPOT/GrEBI"),
+  "vcfclick":     S("VCFclick","gen","registry","VCF database with ClickHouse engine + DuckDB; natural-language MCP layer for variant queries.","MCP: nuin/vcfclick — local deployment, Python.","https://github.com/nuin/vcfclick"),
 
   # ====================================================== Compute ⚫
   "python":       S("Python · scanpy/squidpy","comp","live","scanpy/squidpy/anndata for sc & spatial; pandas/numpy/scipy — all verified installed.","Bash + Python 3.12; Claude writes & runs the analysis now."),
@@ -181,7 +185,7 @@ STATIONS = {
   "grants":       S("research-grants","write","live","NSF/NIH/DOE/DARPA + EU proposals, significance, budgets.","Skill: claude-scientific-writer:research-grants."),
   "paper2web":    S("paper-2-web","write","live","Paper → website / video / poster for dissemination.","Skill: claude-scientific-writer:paper-2-web."),
   "posters":      S("posters (LaTeX/PPTX)","write","live","Conference posters via beamerposter/tikz or PPTX.","Skills: latex-posters / pptx-posters."),
-  "zotero":       S("Zotero","write","unconfirmed","Reference-manager library (collections, attachments).","Community Zotero MCPs exist — confirm before wiring.","https://www.zotero.org"),
+  "zotero":       S("Zotero MCP","write","registry","Reference-manager library — discuss papers, semantic search, citations across your collection.","MCP: 54yyyu/zotero-mcp — 6K+ stars; run locally alongside Zotero desktop.","https://github.com/54yyyu/zotero-mcp"),
   "overleaf":     S("Overleaf","write","unconfirmed","Collaborative LaTeX authoring.","No vetted MCP; use via web / git bridge.","https://www.overleaf.com"),
 
   # ====================================================== Orchestration ⚪

@@ -75,6 +75,7 @@ STATIONS = {
   "litreview":    S("literature-review","lit","live","Systematic reviews across PubMed/arXiv/bioRxiv/Semantic Scholar (PRISMA).","Skill: claude-scientific-writer:literature-review."),
   "researchlookup":S("research-lookup","lit","live","Fast current-research lookup (Parallel/Perplexity) for facts & papers.","Skill: claude-scientific-writer:research-lookup."),
   "pubmedmcp":    S("PubMed MCP","lit","registry","Standalone PubMed search/fetch over MCP.","MCP: andybrandt/mcp-simple-pubmed or grll/pubmedmcp — confirm repo, add to config."),
+  "cyapubmed":    S("PubMed+EuropePMC MCP","lit","registry","PubMed & EuropePMC search, full text, MeSH terms & citations.","MCP: cyanheads/pubmed-mcp-server (BioContextAI-listed) — confirm repo.","https://github.com/cyanheads/pubmed-mcp-server"),
   "gscholar":     S("Google Scholar MCP","lit","registry","Scholar search over MCP (no official API; scrapes).","MCP: JackKuo666/Google-Scholar-MCP-Server — confirm repo."),
   "wiley":        S("Wiley Scholar Gateway","lit","verified","Wiley full-text scholarly gateway (marketplace remote MCP).","Install via /plugin marketplace add anthropics/life-sciences."),
 
@@ -106,6 +107,11 @@ STATIONS = {
   "cellosaurus":  S("Cellosaurus MCP","gen","registry","Cell-line knowledge resource.","MCP: biocontext-ai/unofficial-cellosaurus-mcp."),
   "biostudies":   S("BioStudies MCP","gen","registry","EBI BioStudies datasets & supplementary data.","MCP: EBIBioStudies/biostudies-mcp-server — confirm repo."),
   "gwas":         S("GWAS Catalog MCP","gen","registry","GWAS associations (also inside BioMCP).","MCP: koido/gwas-catalog-mcp — confirm repo."),
+  "mavedb":       S("MaveDB MCP","gen","registry","Multiplexed assay variant-effect scores from MAVE experiments.","MCP: berntpopp/mavedb-link — confirm repo.","https://github.com/berntpopp/mavedb-link"),
+  "clingenmcp":   S("ClinGen MCP","gen","registry","Expert-panel gene–disease validity and dosage-sensitivity curation.","MCP: cyanheads/clingen-mcp-server — confirm repo.","https://github.com/cyanheads/clingen-mcp-server"),
+  "igvf":         S("IGVF Portal MCP","gen","verified","NHGRI IGVF consortium — functional effects of genomic variation.","Official MCP: IGVF-DACC/igvf-portal-mcp.","https://github.com/IGVF-DACC/igvf-portal-mcp"),
+  "justprs":      S("just-prs MCP","gen","registry","PRS computation + PGS Catalog; percentile & absolute risk analysis.","MCP: dna-seq/just-prs-mcp — confirm repo.","https://github.com/dna-seq/just-prs-mcp"),
+  "opengenes":    S("OpenGenes MCP","gen","registry","Curated aging/lifespan-intervention gene database; remote endpoint available.","MCP: longevity-genie/opengenes-mcp · remote: opengenes-mcp.longevity-genie.info/mcp","https://github.com/longevity-genie/opengenes-mcp"),
 
   # ====================================================== Compute ⚫
   "python":       S("Python · scanpy/squidpy","comp","live","scanpy/squidpy/anndata for sc & spatial; pandas/numpy/scipy — all verified installed.","Bash + Python 3.12; Claude writes & runs the analysis now."),
@@ -129,6 +135,7 @@ STATIONS = {
   "omnipath":     S("OmniPath MCP","comp","registry","Signaling/regulatory networks (Saez lab).","MCP: saezlab/omnipath-next."),
   "biocypher":    S("BioCypher MCP","comp","registry","Build & query biomedical knowledge graphs.","MCP: biocypher/biocypher-mcp."),
   "gget":         S("gget MCP","comp","registry","Swiss-army genomics queries (Ensembl/UniProt/BLAST/…).","MCP: longevity-genie/gget-mcp."),
+  "scvimcp":      S("scvi-tools MCP","comp","verified","Official YosefLab MCP: scvi-tools knowledge layer for single-cell deep generative models.","MCP: YosefLab/scvi-tools-mcp.","https://github.com/YosefLab/scvi-tools-mcp"),
 
   # ====================================================== Statistics 🔵
   "statsmodels":  S("statsmodels / scipy","stat","live","Regression, GLM, mixed models, hypothesis tests in Python.","Bash + Python; Claude writes the analysis."),
@@ -158,6 +165,9 @@ STATIONS = {
   "pubchem":      S("PubChem MCP","clin","registry","Chemical structures, properties & bioassays.","MCP: cyanheads/pubchem-mcp-server."),
   "pharmacology": S("Pharmacology MCP","clin","registry","Guide to PHARMACOLOGY — targets & ligands.","MCP: longevity-genie/pharmacology-mcp."),
   "nexonco":      S("NexOnco MCP","clin","registry","Oncology clinical decisioning.","MCP: Nexgene-Research/nexonco-mcp."),
+  "orphanetmcp":  S("Orphanet MCP","clin","registry","Rare-disease nomenclature + gene–disease associations (Orphanet).","MCP: berntpopp/orphanet-link — confirm repo.","https://github.com/berntpopp/orphanet-link"),
+  "hpolink":      S("HPO MCP","clin","registry","Human Phenotype Ontology — phenotype terms, hierarchy & disease links.","MCP: berntpopp/hpo-link — confirm repo.","https://github.com/berntpopp/hpo-link"),
+  "clinpgx":      S("ClinPGx MCP","clin","registry","Pharmacogenomics: CPIC, PharmGKB & PharmCAT variant-drug evidence.","MCP: berntpopp/clinpgx-link — confirm repo.","https://github.com/berntpopp/clinpgx-link"),
 
   # ====================================================== Visualization 🟡
   "biorender":    S("BioRender","viz","live","Publication figures from a vast bio icon/template library.","MCP connected now — search icons & templates.","https://www.biorender.com"),

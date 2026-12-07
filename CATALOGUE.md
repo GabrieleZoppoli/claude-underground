@@ -52,6 +52,7 @@ plus targeted follow-up fetches. Generated 2026-06-02.
 ### 🔴 Line 1 — Literature & Evidence
 - ✅ BioMCP (lit federation: PubMed/PubTator3/Europe PMC/Semantic Scholar) — genomoncology/biomcp
 - 📇 PubMed MCPs — andybrandt-mcp-simple-pubmed · grll-pubmedmcp
+- 📇 **PubMed+EuropePMC MCP** — cyanheads/pubmed-mcp-server *(BioContextAI-listed; PubMed & EuropePMC search, full text, MeSH terms & citations)*
 - 📇 Google Scholar MCP — JackKuo666-Google-Scholar-MCP-Server
 - ✅ Marketplace: PubMed (no-auth), Wiley Scholar Gateway, Consensus — anthropics/life-sciences
 - 🌐 Europe PMC API · Semantic Scholar API (both public; ⚠️ standalone MCPs not separately confirmed)
@@ -65,6 +66,11 @@ plus targeted follow-up fetches. Generated 2026-06-02.
 - 📇 UniProt MCP — TakumiY235-uniprot-mcp-server · 🌐 uniprot.org/help/api_queries
 - 📇 NCBI MCP — noahzeidenberg-ncbi-mcp · 📇 BioMart — jzinno-biomart-mcp · 📇 biobtree (ID map) — tamerh-biobtree
 - 📇 GWAS Catalog — koido-gwas-catalog-mcp · 📇 HGNC nomenclature — armish-hgnc.mcp
+- 📇 **MaveDB MCP** — berntpopp/mavedb-link *(multiplexed assay variant-effect scores from MAVE experiments)*
+- 📇 **ClinGen MCP** — cyanheads/clingen-mcp-server *(expert-panel gene–disease validity and dosage sensitivity)*
+- ✅ **IGVF Portal MCP** — IGVF-DACC/igvf-portal-mcp *(official NHGRI IGVF consortium — functional effects of genomic variation)*
+- 📇 **just-prs MCP** — dna-seq/just-prs-mcp *(PRS computation + PGS Catalog; percentile & absolute risk analysis)*
+- 📇 **OpenGenes MCP** — longevity-genie/opengenes-mcp *(curated aging/lifespan-intervention gene database; remote endpoint available)*
 - 📇 VEP — not-a-feature-VEPmcp · 📇 Evo2 genomic LM — not-a-feature-evo2-mcp
 - 📇 BioThings (MyGene/MyVariant) — Augmented-Nature-BioThings-MCP-Server · longevity-genie-biothings-mcp
 - 📇 InterPro — bio-mcp-interpro · 📇 RNAcentral — RNAcentral-rnacentral-mcp-server · 📇 PDBe structures — PDBeurope-PDBe-MCP-Servers
@@ -81,6 +87,7 @@ plus targeted follow-up fetches. Generated 2026-06-02.
 - 📇 OmniPath networks (Saez lab) — saezlab-omnipath-next · 📇 BioCypher knowledge graphs — biocypher-biocypher-mcp
 - 📇 ToolUniverse (Harvard MIMS, 200+ tools aggregator) — mims-harvard-ToolUniverse · 📇 gget — longevity-genie-gget-mcp
 - ✅ Marketplace skills: single-cell-rna-qc, nextflow-development (nf-core), scvi-tools — anthropics/life-sciences
+- ✅ **scvi-tools MCP** — YosefLab/scvi-tools-mcp *(official YosefLab MCP: scvi-tools knowledge layer for single-cell deep generative models)*
 - Local (already installed): Python+scanpy/squidpy/anndata ✓ · R 4.5 ✓ (add Seurat/DESeq2 via BiocManager)
 
 ### 🔵 Line 4 — Statistics & Trial Design
@@ -94,6 +101,9 @@ plus targeted follow-up fetches. Generated 2026-06-02.
 - 📇 Ontologies: OLS4 (EBI) — EBISPOT-ols4 · BioPortal (SNOMED/UMLS etc.) — ncbo-bioportal-mcp
 - 📇 Drugs/chem: ChEMBL — JackKuo666-ChEMBL-MCP-Server · PubChem — cyanheads-pubchem-mcp-server / JackKuo666-PubChem-MCP-Server · pharmacology — longevity-genie-pharmacology-mcp
 - 📇 Oncology decisioning — Nexgene-Research-nexonco-mcp
+- 📇 **Orphanet MCP** — berntpopp/orphanet-link *(rare-disease nomenclature + gene–disease associations)*
+- 📇 **HPO MCP** — berntpopp/hpo-link *(Human Phenotype Ontology — phenotype terms, hierarchy & disease links)*
+- 📇 **ClinPGx MCP** — berntpopp/clinpgx-link *(pharmacogenomics: CPIC, PharmGKB & PharmCAT variant-drug evidence)*
 - 🌐 openFDA · EU CTIS/CTR · WHO ICTRP · EMA · HL7 FHIR · REDCap (public APIs; ⚠️ MCPs not confirmed)
 
 ### 🟡 Line 6 — Visualization & Figures

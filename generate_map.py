@@ -75,6 +75,9 @@ STATIONS = {
   "litreview":    S("literature-review","lit","live","Systematic reviews across PubMed/arXiv/bioRxiv/Semantic Scholar (PRISMA).","Skill: claude-scientific-writer:literature-review."),
   "researchlookup":S("research-lookup","lit","live","Fast current-research lookup (Parallel/Perplexity) for facts & papers.","Skill: claude-scientific-writer:research-lookup."),
   "pubmedmcp":    S("PubMed MCP","lit","registry","Standalone PubMed search/fetch over MCP.","MCP: andybrandt/mcp-simple-pubmed or grll/pubmedmcp — confirm repo, add to config."),
+  "pubmedmcp2":   S("PubMed+EuropePMC MCP","lit","registry","PubMed & EuropePMC search with full text, MeSH terms and citation links (cyanheads).","MCP: cyanheads/pubmed-mcp-server","https://github.com/cyanheads/pubmed-mcp-server"),
+  "biorxivmcp":   S("bioRxiv/medRxiv MCP","lit","registry","Search & retrieve bioRxiv/medRxiv preprints by DOI, date or keyword; full text as Markdown; journal crosswalk.","MCP: cyanheads/biorxiv-mcp-server","https://github.com/cyanheads/biorxiv-mcp-server"),
+  "sibexpasy":    S("SIB ExPASy SPARQL","lit","verified","SIB Swiss Institute: SPARQL access to UniProt, Bgee, Rhea, Cellosaurus, OMA, SwissLipids; official remote endpoint.","Official remote MCP: sib-swiss/sparql-llm · https://chat.expasy.org/mcp","https://github.com/sib-swiss/sparql-llm"),
   "gscholar":     S("Google Scholar MCP","lit","registry","Scholar search over MCP (no official API; scrapes).","MCP: JackKuo666/Google-Scholar-MCP-Server — confirm repo."),
   "wiley":        S("Wiley Scholar Gateway","lit","verified","Wiley full-text scholarly gateway (marketplace remote MCP).","Install via /plugin marketplace add anthropics/life-sciences."),
 
@@ -106,6 +109,10 @@ STATIONS = {
   "cellosaurus":  S("Cellosaurus MCP","gen","registry","Cell-line knowledge resource.","MCP: biocontext-ai/unofficial-cellosaurus-mcp."),
   "biostudies":   S("BioStudies MCP","gen","registry","EBI BioStudies datasets & supplementary data.","MCP: EBIBioStudies/biostudies-mcp-server — confirm repo."),
   "gwas":         S("GWAS Catalog MCP","gen","registry","GWAS associations (also inside BioMCP).","MCP: koido/gwas-catalog-mcp — confirm repo."),
+  "ebisearch":    S("EBI Search MCP","gen","verified","EMBL-EBI unified search across 187 biological databases (proteins, genes, structures, literature); official remote endpoint.","Official remote MCP: ebi-wp/ebisearch-mcp · https://www.ebi.ac.uk/ebisearch/mcp","https://github.com/ebi-wp/ebisearch-mcp"),
+  "interpromcp":  S("InterPro MCP (official)","gen","verified","EMBL-EBI InterPro protein families, domains, InterProScan; official remote endpoint and 13 tools.","Official remote MCP: ebi-pf-team/interpro-mcp · https://www.ebi.ac.uk/interpro/mcp","https://github.com/ebi-pf-team/interpro-mcp"),
+  "gnomadmcp":    S("gnomAD MCP","gen","registry","Population genetics from gnomAD: per-ancestry allele frequencies, LoF constraint, variant co-occurrence, ClinVar.","MCP: cyanheads/gnomad-genetics-mcp-server","https://github.com/cyanheads/gnomad-genetics-mcp-server"),
+  "proteinmcp":   S("Protein Structure MCP","gen","registry","PDB + AlphaFold: structure search, metadata, ligands, binding sites, similarity & structural alignment.","MCP: cyanheads/protein-mcp-server","https://github.com/cyanheads/protein-mcp-server"),
 
   # ====================================================== Compute ⚫
   "python":       S("Python · scanpy/squidpy","comp","live","scanpy/squidpy/anndata for sc & spatial; pandas/numpy/scipy — all verified installed.","Bash + Python 3.12; Claude writes & runs the analysis now."),
@@ -117,6 +124,7 @@ STATIONS = {
   "cfdna":        S("cfDNA stack","comp","verified","Your liquid-biopsy tools: ichorCNA, MEDIPS/MeDEStrand, fragmentomics, ONT.","Local conda envs; Claude orchestrates RENOVATE/MIMESIS pipelines."),
   "chatspatial":  S("ChatSpatial","comp","verified","Spatial-transcriptomics agent — ~60 methods (Xenium/Visium/MERFISH).","MCP: cafferychen777/ChatSpatial.","https://github.com/cafferychen777/ChatSpatial"),
   "scmcp":        S("SCMCP","comp","verified","scRNA-seq analysis via scverse (scanpy).","MCP: scmcphub/scmcp.","https://github.com/scmcphub/scmcp"),
+  "scvimcp":      S("scvi-tools MCP","comp","registry","Yosef Lab official MCP: scvi-tools model docs, tutorials, API reference, pretrained HuggingFace Hub models & FAQs (knowledge layer, no runtime execution).","MCP: YosefLab/scvi-tools-mcp","https://github.com/YosefLab/scvi-tools-mcp"),
   "scqc":         S("sc-RNA-QC skill","comp","verified","Official single-cell-rna-qc skill (marketplace).","Install: /plugin install single-cell-rna-qc@life-sciences."),
   "nfcoreskill":  S("nf-core dev skill","comp","verified","Official nextflow-development skill (marketplace).","Install via anthropics/life-sciences marketplace."),
   "scvitools":    S("scvi-tools","comp","verified","Probabilistic single-cell models skill (marketplace).","Install via anthropics/life-sciences marketplace."),
@@ -151,6 +159,9 @@ STATIONS = {
   "fdaema":       S("FDA / EMA","clin","verified","Approvals, labels, guidance, safety — regulatory grounding.","openFDA API; EMA via browser.","https://open.fda.gov"),
   "whoictrp":     S("WHO ICTRP","clin","verified","Cross-registry trial search (incl. non-US/EU).","ICTRP portal via browser.","https://trialsearch.who.int"),
   "omop":         S("OMOP / OHDSI MCP","clin","registry","OMOP common data model / OHDSI analytics.","MCP: OHNLP/omop_mcp."),
+  "omophub":      S("OMOPHub MCP","clin","verified","OHDSI OMOP standardized vocabularies: 11M+ concepts across SNOMED CT, ICD-10, RxNorm, LOINC; official remote endpoint.","Official remote MCP: OMOPHub/omophub-mcp · https://mcp.omophub.com/mcp (free plan 3k calls/mo)","https://github.com/OMOPHub/omophub-mcp"),
+  "openfdamcp":   S("openFDA MCP","clin","registry","Drug & device adverse events, labels, approvals, device clearances, recalls, NDC lookups — FDA data over MCP.","MCP: cyanheads/openfda-mcp-server","https://github.com/cyanheads/openfda-mcp-server"),
+  "pgxmcp":       S("Pharmacogenomics MCP","clin","registry","CPIC & ClinPGx guidelines: gene–drug pairs, diplotype-to-phenotype, allele frequencies & prescribing recommendations.","MCP: cyanheads/pharmacogenomics-guidelines-mcp-server","https://github.com/cyanheads/pharmacogenomics-guidelines-mcp-server"),
   "dicom":        S("DICOM MCP","clin","registry","Query/retrieve DICOM medical imaging.","MCP: ChristianHinge/dicom-mcp."),
   "ols4":         S("OLS4 MCP","clin","registry","EBI Ontology Lookup Service — ontologies & terms.","MCP: EBISPOT/ols4."),
   "bioportal":    S("BioPortal MCP","clin","registry","SNOMED / UMLS / biomedical ontologies.","MCP: ncbo/bioportal-mcp."),

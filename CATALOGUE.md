@@ -52,8 +52,11 @@ plus targeted follow-up fetches. Generated 2026-06-02.
 ### 🔴 Line 1 — Literature & Evidence
 - ✅ BioMCP (lit federation: PubMed/PubTator3/Europe PMC/Semantic Scholar) — genomoncology/biomcp
 - 📇 PubMed MCPs — andybrandt-mcp-simple-pubmed · grll-pubmedmcp
+- 📇 PubMed+EuropePMC MCP (full text, MeSH, citations) — cyanheads/pubmed-mcp-server [**NEW 2026-12-14**]
+- 📇 bioRxiv/medRxiv MCP (full text Markdown, journal crosswalk) — cyanheads/biorxiv-mcp-server [**NEW 2026-12-14**]
 - 📇 Google Scholar MCP — JackKuo666-Google-Scholar-MCP-Server
 - ✅ Marketplace: PubMed (no-auth), Wiley Scholar Gateway, Consensus — anthropics/life-sciences
+- ✅ SIB ExPASy SPARQL MCP (UniProt/Bgee/Rhea/Cellosaurus; official remote endpoint: chat.expasy.org/mcp) — sib-swiss/sparql-llm [**NEW 2026-12-14**]
 - 🌐 Europe PMC API · Semantic Scholar API (both public; ⚠️ standalone MCPs not separately confirmed)
 
 ### 🟢 Line 2 — Genomic Data & Sequencing
@@ -61,13 +64,17 @@ plus targeted follow-up fetches. Generated 2026-06-02.
 - ✅ cBioPortal MCP (official) — cBioPortal/cbioportal-mcp · 🌐 REST: cbioportal.org/api/v3/api-docs
 - ✅ Open Targets MCP (official) — opentargets/open-targets-platform-mcp · 🌐 GraphQL: api.platform.opentargets.org
 - ✅ ENA Nucleotide Archive MCP — biocontext-ai/nucleotide_archive_mcp
+- ✅ EBI Search MCP (official EMBL-EBI; 187 databases; remote endpoint: ebi.ac.uk/ebisearch/mcp) — ebi-wp/ebisearch-mcp [**NEW 2026-12-14**]
+- ✅ InterPro MCP (official EMBL-EBI; protein families/InterProScan; remote endpoint: ebi.ac.uk/interpro/mcp) — ebi-pf-team/interpro-mcp [**NEW 2026-12-14**]
+- 📇 gnomAD MCP (per-ancestry allele frequencies, LoF constraint, variant co-occurrence) — cyanheads/gnomad-genetics-mcp-server [**NEW 2026-12-14**]
+- 📇 Protein Structure MCP (PDB + AlphaFold: structure search, ligands, structural alignment) — cyanheads/protein-mcp-server [**NEW 2026-12-14**]
 - 📇 Ensembl MCP — effieklimi-ensembl-mcp-server · 🌐 rest.ensembl.org (VEP)
 - 📇 UniProt MCP — TakumiY235-uniprot-mcp-server · 🌐 uniprot.org/help/api_queries
 - 📇 NCBI MCP — noahzeidenberg-ncbi-mcp · 📇 BioMart — jzinno-biomart-mcp · 📇 biobtree (ID map) — tamerh-biobtree
 - 📇 GWAS Catalog — koido-gwas-catalog-mcp · 📇 HGNC nomenclature — armish-hgnc.mcp
 - 📇 VEP — not-a-feature-VEPmcp · 📇 Evo2 genomic LM — not-a-feature-evo2-mcp
 - 📇 BioThings (MyGene/MyVariant) — Augmented-Nature-BioThings-MCP-Server · longevity-genie-biothings-mcp
-- 📇 InterPro — bio-mcp-interpro · 📇 RNAcentral — RNAcentral-rnacentral-mcp-server · 📇 PDBe structures — PDBeurope-PDBe-MCP-Servers
+- 📇 InterPro (community) — bio-mcp-interpro · 📇 RNAcentral — RNAcentral-rnacentral-mcp-server · 📇 PDBe structures — PDBeurope-PDBe-MCP-Servers
 - 📇 Cellosaurus cell lines — biocontext-ai-unofficial-cellosaurus-mcp · 📇 BioStudies — EBIBioStudies-biostudies-mcp-server
 - 🌐 GDC/TCGA API (incl. /analysis/survival) — gdc.cancer.gov/developers (⚠️ no GDC MCP found)
 - 🌐 No-MCP-verified but public: UCSC, dbSNP/dbVar, ENCODE (use via API/browser)
@@ -75,6 +82,7 @@ plus targeted follow-up fetches. Generated 2026-06-02.
 ### ⚫ Line 3 — Compute & Pipelines (incl. single-cell / spatial)
 - ✅ ChatSpatial (spatial, ~60 methods) — cafferychen777/ChatSpatial
 - ✅ SCMCP (scRNA-seq, scverse) — scmcphub/scmcp
+- 📇 scvi-tools MCP (Yosef Lab official; model docs, tutorials, pretrained models, FAQs) — YosefLab/scvi-tools-mcp [**NEW 2026-12-14**]
 - 📇 AnnData MCP — biocontext-ai-anndata-mcp · 📇 CELLxGENE Census MCP — MaxMLang-cxg-census-mcp
 - 📇 Galaxy MCP — galaxyproject-galaxy-mcp · 📇 Enrichr enrichment — tianqitang1-enrichr-mcp-server
 - 📇 STRING (PPI) — meringlab-string-mcp · 📇 Reactome (pathways) — Augmented-Nature-Reactome-MCP-Server
@@ -91,6 +99,9 @@ plus targeted follow-up fetches. Generated 2026-06-02.
 
 ### 🟣 Line 5 — Clinical & Regulatory
 - 📇 OMOP / OHDSI MCP — OHNLP-omop_mcp · 📇 DICOM imaging MCP — ChristianHinge-dicom-mcp
+- ✅ OMOPHub MCP (11M+ OMOP concepts: SNOMED CT/ICD-10/RxNorm/LOINC; remote endpoint: mcp.omophub.com/mcp) — OMOPHub/omophub-mcp [**NEW 2026-12-14**]
+- 📇 openFDA MCP (drug & device adverse events, labels, approvals, recalls, NDC) — cyanheads/openfda-mcp-server [**NEW 2026-12-14**]
+- 📇 Pharmacogenomics Guidelines MCP (CPIC/ClinPGx gene–drug pairs, diplotype-to-phenotype) — cyanheads/pharmacogenomics-guidelines-mcp-server [**NEW 2026-12-14**]
 - 📇 Ontologies: OLS4 (EBI) — EBISPOT-ols4 · BioPortal (SNOMED/UMLS etc.) — ncbo-bioportal-mcp
 - 📇 Drugs/chem: ChEMBL — JackKuo666-ChEMBL-MCP-Server · PubChem — cyanheads-pubchem-mcp-server / JackKuo666-PubChem-MCP-Server · pharmacology — longevity-genie-pharmacology-mcp
 - 📇 Oncology decisioning — Nexgene-Research-nexonco-mcp

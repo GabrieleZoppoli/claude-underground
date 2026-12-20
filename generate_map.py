@@ -78,6 +78,7 @@ STATIONS = {
   "gscholar":     S("Google Scholar MCP","lit","registry","Scholar search over MCP (no official API; scrapes).","MCP: JackKuo666/Google-Scholar-MCP-Server — confirm repo."),
   "wiley":        S("Wiley Scholar Gateway","lit","verified","Wiley full-text scholarly gateway (marketplace remote MCP).","Install via /plugin marketplace add anthropics/life-sciences."),
 
+  "biorxiv_mcp": S("bioRxiv/medRxiv MCP","lit","registry","Search/retrieve bioRxiv & medRxiv preprints by DOI, date or keyword.","MCP: cyanheads/biorxiv-mcp-server — clone, run, add to config.","https://github.com/cyanheads/biorxiv-mcp-server"),
   # ====================================================== Genomic 🟢
   "synapse":      S("Synapse.org","gen","live","Sage Bionetworks repository — controlled-access cohorts, consortium data.","MCP connected now — search & pull datasets (auth for controlled access).","https://www.synapse.org"),
   "geosra":       S("GEO / SRA","gen","verified","NCBI expression (GEO) & raw reads (SRA) — public omics at scale.","NCBI E-utilities API; or an NCBI MCP (see below).","https://www.ncbi.nlm.nih.gov/geo/"),
@@ -107,6 +108,10 @@ STATIONS = {
   "biostudies":   S("BioStudies MCP","gen","registry","EBI BioStudies datasets & supplementary data.","MCP: EBIBioStudies/biostudies-mcp-server — confirm repo."),
   "gwas":         S("GWAS Catalog MCP","gen","registry","GWAS associations (also inside BioMCP).","MCP: koido/gwas-catalog-mcp — confirm repo."),
 
+  "gnomad_mcp": S("gnomAD MCP","gen","registry","gnomAD per-ancestry allele frequencies and gene constraint.","MCP: cyanheads/gnomad-genetics-mcp-server — clone, run, add to config.","https://github.com/cyanheads/gnomad-genetics-mcp-server"),
+  "interpro_mcp": S("InterPro MCP","gen","registry","EMBL-EBI InterPro protein families/domains classification.","MCP: ebi-pf-team/interpro-mcp — see repo README.","https://github.com/ebi-pf-team/interpro-mcp"),
+  "ebisearch_mcp": S("EBI Search MCP","gen","registry","Cross-resource search over EMBL-EBI biological databases.","MCP: ebi-wp/ebisearch-mcp — see repo README.","https://github.com/ebi-wp/ebisearch-mcp"),
+  "justprs_mcp": S("just-prs MCP","gen","registry","Polygenic risk score computation over the just-prs library.","MCP: dna-seq/just-prs-mcp — clone, run, add to config.","https://github.com/dna-seq/just-prs-mcp"),
   # ====================================================== Compute ⚫
   "python":       S("Python · scanpy/squidpy","comp","live","scanpy/squidpy/anndata for sc & spatial; pandas/numpy/scipy — all verified installed.","Bash + Python 3.12; Claude writes & runs the analysis now."),
   "jupyter":      S("Jupyter","comp","verified","Interactive notebooks — exploratory analysis & figures.","`pip install jupyterlab`; Claude drives notebooks via Bash."),
@@ -130,6 +135,7 @@ STATIONS = {
   "biocypher":    S("BioCypher MCP","comp","registry","Build & query biomedical knowledge graphs.","MCP: biocypher/biocypher-mcp."),
   "gget":         S("gget MCP","comp","registry","Swiss-army genomics queries (Ensembl/UniProt/BLAST/…).","MCP: longevity-genie/gget-mcp."),
 
+  "scvitools_mcp": S("scvi-tools MCP","comp","registry","Probabilistic single-cell omics analysis (scvi-tools) over MCP.","MCP: YosefLab/scvi-tools-mcp — clone, run, add to config.","https://github.com/YosefLab/scvi-tools-mcp"),
   # ====================================================== Statistics 🔵
   "statsmodels":  S("statsmodels / scipy","stat","live","Regression, GLM, mixed models, hypothesis tests in Python.","Bash + Python; Claude writes the analysis."),
   "survival":     S("survival · lifelines","stat","live","Kaplan–Meier, Cox PH, competing risks — your endpoint engine.","lifelines (Py) / survival+survminer (R) via Bash."),
@@ -159,6 +165,10 @@ STATIONS = {
   "pharmacology": S("Pharmacology MCP","clin","registry","Guide to PHARMACOLOGY — targets & ligands.","MCP: longevity-genie/pharmacology-mcp."),
   "nexonco":      S("NexOnco MCP","clin","registry","Oncology clinical decisioning.","MCP: Nexgene-Research/nexonco-mcp."),
 
+  "openfda_mcp": S("openFDA MCP","clin","registry","Drug & device adverse events, labels, approvals, recalls via openFDA.","MCP: cyanheads/openfda-mcp-server — clone, run, add to config.","https://github.com/cyanheads/openfda-mcp-server"),
+  "medcodes_mcp": S("Medical Codes MCP","clin","registry","Offline ICD-10-CM/PCS, HCPCS lookup & crosswalk.","MCP: cyanheads/medical-codes-mcp-server — clone, run, add to config.","https://github.com/cyanheads/medical-codes-mcp-server"),
+  "omophub_mcp": S("OMOPHub MCP","clin","registry","OHDSI OMOP standardized vocabularies: search, map, navigate concepts.","MCP: OMOPHub/omophub-mcp — see repo README for setup.","https://github.com/OMOPHub/omophub-mcp"),
+  "pgx_mcp": S("PGx Guidelines MCP","clin","registry","CPIC/ClinPGx gene-drug pairs and diplotype-to-phenotype guidance.","MCP: cyanheads/pharmacogenomics-guidelines-mcp-server — clone, run, add to config.","https://github.com/cyanheads/pharmacogenomics-guidelines-mcp-server"),
   # ====================================================== Visualization 🟡
   "biorender":    S("BioRender","viz","live","Publication figures from a vast bio icon/template library.","MCP connected now — search icons & templates.","https://www.biorender.com"),
   "mermaid":      S("Mermaid","viz","live","Flowcharts, sequence & ER diagrams from text; live render.","MCP connected now — validate & render diagrams.","https://mermaid.js.org"),

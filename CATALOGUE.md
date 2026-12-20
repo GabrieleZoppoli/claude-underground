@@ -55,6 +55,7 @@ plus targeted follow-up fetches. Generated 2026-06-02.
 - 📇 Google Scholar MCP — JackKuo666-Google-Scholar-MCP-Server
 - ✅ Marketplace: PubMed (no-auth), Wiley Scholar Gateway, Consensus — anthropics/life-sciences
 - 🌐 Europe PMC API · Semantic Scholar API (both public; ⚠️ standalone MCPs not separately confirmed)
+- 📇 bioRxiv/medRxiv MCP — github.com/cyanheads/biorxiv-mcp-server · Search/retrieve bioRxiv & medRxiv preprints by DOI, date or keyword. (weekly discovery 2026-12-20, candidate)
 
 ### 🟢 Line 2 — Genomic Data & Sequencing
 - ✅ BioMCP (variants: MyVariant/ClinVar/gnomAD/CIViC/OncoKB/GWAS) — genomoncology/biomcp
@@ -71,6 +72,10 @@ plus targeted follow-up fetches. Generated 2026-06-02.
 - 📇 Cellosaurus cell lines — biocontext-ai-unofficial-cellosaurus-mcp · 📇 BioStudies — EBIBioStudies-biostudies-mcp-server
 - 🌐 GDC/TCGA API (incl. /analysis/survival) — gdc.cancer.gov/developers (⚠️ no GDC MCP found)
 - 🌐 No-MCP-verified but public: UCSC, dbSNP/dbVar, ENCODE (use via API/browser)
+- 📇 gnomAD MCP — github.com/cyanheads/gnomad-genetics-mcp-server · gnomAD per-ancestry allele frequencies and gene constraint. (weekly discovery 2026-12-20, candidate)
+- 📇 InterPro MCP — github.com/ebi-pf-team/interpro-mcp · EMBL-EBI InterPro protein families/domains classification. (weekly discovery 2026-12-20, candidate)
+- 📇 EBI Search MCP — github.com/ebi-wp/ebisearch-mcp · Cross-resource search over EMBL-EBI biological databases. (weekly discovery 2026-12-20, candidate)
+- 📇 just-prs MCP — github.com/dna-seq/just-prs-mcp · Polygenic risk score computation over the just-prs library. (weekly discovery 2026-12-20, candidate)
 
 ### ⚫ Line 3 — Compute & Pipelines (incl. single-cell / spatial)
 - ✅ ChatSpatial (spatial, ~60 methods) — cafferychen777/ChatSpatial
@@ -82,6 +87,7 @@ plus targeted follow-up fetches. Generated 2026-06-02.
 - 📇 ToolUniverse (Harvard MIMS, 200+ tools aggregator) — mims-harvard-ToolUniverse · 📇 gget — longevity-genie-gget-mcp
 - ✅ Marketplace skills: single-cell-rna-qc, nextflow-development (nf-core), scvi-tools — anthropics/life-sciences
 - Local (already installed): Python+scanpy/squidpy/anndata ✓ · R 4.5 ✓ (add Seurat/DESeq2 via BiocManager)
+- 📇 scvi-tools MCP — github.com/YosefLab/scvi-tools-mcp · Probabilistic single-cell omics analysis (scvi-tools) over MCP. (weekly discovery 2026-12-20, candidate)
 
 ### 🔵 Line 4 — Statistics & Trial Design
 - ✅ ClinicalTrials.gov MCP — cyanheads/clinicaltrialsgov-mcp-server · 🌐 API v2: clinicaltrials.gov/api/v2/studies
@@ -95,6 +101,10 @@ plus targeted follow-up fetches. Generated 2026-06-02.
 - 📇 Drugs/chem: ChEMBL — JackKuo666-ChEMBL-MCP-Server · PubChem — cyanheads-pubchem-mcp-server / JackKuo666-PubChem-MCP-Server · pharmacology — longevity-genie-pharmacology-mcp
 - 📇 Oncology decisioning — Nexgene-Research-nexonco-mcp
 - 🌐 openFDA · EU CTIS/CTR · WHO ICTRP · EMA · HL7 FHIR · REDCap (public APIs; ⚠️ MCPs not confirmed)
+- 📇 openFDA MCP — github.com/cyanheads/openfda-mcp-server · Drug & device adverse events, labels, approvals, recalls via openFDA. (weekly discovery 2026-12-20, candidate)
+- 📇 Medical Codes MCP — github.com/cyanheads/medical-codes-mcp-server · Offline ICD-10-CM/PCS, HCPCS lookup & crosswalk. (weekly discovery 2026-12-20, candidate)
+- 📇 OMOPHub MCP — github.com/OMOPHub/omophub-mcp · OHDSI OMOP standardized vocabularies: search, map, navigate concepts. (weekly discovery 2026-12-20, candidate)
+- 📇 PGx Guidelines MCP — github.com/cyanheads/pharmacogenomics-guidelines-mcp-server · CPIC/ClinPGx gene-drug pairs and diplotype-to-phenotype guidance. (weekly discovery 2026-12-20, candidate)
 
 ### 🟡 Line 6 — Visualization & Figures
 - ✅ BioRender (marketplace) — anthropics/life-sciences

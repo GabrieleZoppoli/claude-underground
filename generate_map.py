@@ -75,6 +75,8 @@ STATIONS = {
   "litreview":    S("literature-review","lit","live","Systematic reviews across PubMed/arXiv/bioRxiv/Semantic Scholar (PRISMA).","Skill: claude-scientific-writer:literature-review."),
   "researchlookup":S("research-lookup","lit","live","Fast current-research lookup (Parallel/Perplexity) for facts & papers.","Skill: claude-scientific-writer:research-lookup."),
   "pubmedmcp":    S("PubMed MCP","lit","registry","Standalone PubMed search/fetch over MCP.","MCP: andybrandt/mcp-simple-pubmed or grll/pubmedmcp — confirm repo, add to config."),
+  "pubmedcy":   S("PubMed + EuropePMC MCP","lit","registry","PubMed & Europe PMC search, full text, MeSH and citations.","MCP: cyanheads/pubmed-mcp-server — confirm repo.","https://github.com/cyanheads/pubmed-mcp-server"),  # weekly-discovery candidate
+  "biorxivmcp": S("bioRxiv MCP","lit","registry","bioRxiv/medRxiv preprint search by DOI, date or keyword over MCP.","MCP: cyanheads/biorxiv-mcp-server — confirm repo.","https://github.com/cyanheads/biorxiv-mcp-server"),  # weekly-discovery candidate
   "gscholar":     S("Google Scholar MCP","lit","registry","Scholar search over MCP (no official API; scrapes).","MCP: JackKuo666/Google-Scholar-MCP-Server — confirm repo."),
   "wiley":        S("Wiley Scholar Gateway","lit","verified","Wiley full-text scholarly gateway (marketplace remote MCP).","Install via /plugin marketplace add anthropics/life-sciences."),
 
@@ -85,6 +87,7 @@ STATIONS = {
   "ucsc":         S("UCSC Browser","gen","verified","Genome browser, tracks, liftOver, table browser.","UCSC REST API; browser for exploration.","https://genome.ucsc.edu"),
   "gdc":          S("GDC / TCGA","gen","verified","NCI Genomic Data Commons + TCGA — mutations, CNV, expression, /analysis/survival.","Public REST API (gdc.cancer.gov/developers); no GDC MCP yet.","https://gdc.cancer.gov"),
   "clinvar":      S("ClinVar / gnomAD","gen","verified","Clinical variant significance + population allele frequencies.","NCBI / gnomAD APIs; also federated inside BioMCP.","https://gnomad.broadinstitute.org"),
+  "gnomadmcp":  S("gnomAD MCP","gen","registry","Per-ancestry allele frequencies, LoF constraint over gnomAD.","MCP: cyanheads/gnomad-genetics-mcp-server — confirm repo.","https://github.com/cyanheads/gnomad-genetics-mcp-server"),  # weekly-discovery candidate
   "cbioportal":   S("cBioPortal","gen","verified","Cancer genomics portal — TCGA, mutations, CNA, clinical.","REST API (cbioportal.org/api); MCP below.","https://www.cbioportal.org"),
   "depmap":       S("DepMap / OncoKB","gen","verified","Dependency/essentiality screens + precision-oncology annotation.","DepMap downloads; OncoKB API (token).","https://depmap.org"),
   "cellxgene":    S("CELLxGENE","gen","verified","Single-cell/spatial atlases — directly relevant to your Xenium work.","CZ CELLxGENE Census API; Census MCP below.","https://cellxgene.cziscience.com"),
@@ -106,6 +109,8 @@ STATIONS = {
   "cellosaurus":  S("Cellosaurus MCP","gen","registry","Cell-line knowledge resource.","MCP: biocontext-ai/unofficial-cellosaurus-mcp."),
   "biostudies":   S("BioStudies MCP","gen","registry","EBI BioStudies datasets & supplementary data.","MCP: EBIBioStudies/biostudies-mcp-server — confirm repo."),
   "gwas":         S("GWAS Catalog MCP","gen","registry","GWAS associations (also inside BioMCP).","MCP: koido/gwas-catalog-mcp — confirm repo."),
+  "ebisearchmcp":S("EBI Search MCP","gen","registry","Cross-database search over EMBL-EBI biological resources.","Remote MCP: https://www.ebi.ac.uk/ebisearch/mcp — confirm endpoint.","https://github.com/ebi-wp/ebisearch-mcp"),  # weekly-discovery candidate
+  "gwasofficial":S("GWAS Catalog MCP (official)","gen","registry","GWAS Catalog team's own MCP: associations, studies, traits.","Remote MCP: https://www.ebi.ac.uk/gwas/mcp (per BioContextAI registry; confirm before wiring).","https://github.com/gwas-catalog/mcp"),  # weekly-discovery candidate
 
   # ====================================================== Compute ⚫
   "python":       S("Python · scanpy/squidpy","comp","live","scanpy/squidpy/anndata for sc & spatial; pandas/numpy/scipy — all verified installed.","Bash + Python 3.12; Claude writes & runs the analysis now."),
@@ -120,6 +125,7 @@ STATIONS = {
   "scqc":         S("sc-RNA-QC skill","comp","verified","Official single-cell-rna-qc skill (marketplace).","Install: /plugin install single-cell-rna-qc@life-sciences."),
   "nfcoreskill":  S("nf-core dev skill","comp","verified","Official nextflow-development skill (marketplace).","Install via anthropics/life-sciences marketplace."),
   "scvitools":    S("scvi-tools","comp","verified","Probabilistic single-cell models skill (marketplace).","Install via anthropics/life-sciences marketplace."),
+  "scvimcp":    S("scvi-tools MCP","comp","registry","Deep probabilistic single-cell omics analysis over MCP.","MCP: yoseflab/scvi-tools-mcp — confirm repo.","https://github.com/yoseflab/scvi-tools-mcp"),  # weekly-discovery candidate
   "anndata":      S("AnnData MCP","comp","registry","Operate on AnnData (.h5ad) objects over MCP.","MCP: biocontext-ai/anndata-mcp."),
   "cxgcensus":    S("CxG Census MCP","comp","registry","Query the CZ CELLxGENE Census single-cell atlas.","MCP: MaxMLang/cxg-census-mcp — confirm repo."),
   "galaxymcp":    S("Galaxy MCP","comp","registry","Drive Galaxy workflows & histories over MCP.","MCP: galaxyproject/galaxy-mcp."),
@@ -149,6 +155,10 @@ STATIONS = {
   "cltrials":     S("ClinicalTrials.gov","clin","verified","Global trial registry — design, comparators, recruitment.","CTG API v2 via browser/HTTP.","https://clinicaltrials.gov"),
   "euctr":        S("EU CTR / CTIS","clin","verified","EU clinical trials register & CTIS — the EU/IT regulatory side.","CTIS public portal via browser.","https://euclinicaltrials.eu"),
   "fdaema":       S("FDA / EMA","clin","verified","Approvals, labels, guidance, safety — regulatory grounding.","openFDA API; EMA via browser.","https://open.fda.gov"),
+  "folkloremcp":S("Folklore Variant Interpretation MCP","clin","registry","Clinical variant interpretation, ACMG/AMP evidence and literature.","Remote MCP: https://api.helena.bio/folklore/v1/mcp — confirm endpoint.","https://github.com/helena-bioinformatics/folklore-mcp"),  # weekly-discovery candidate
+  "omophubmcp": S("OMOPHub MCP","clin","registry","OHDSI OMOP standardized vocabularies: search, map, navigate.","Remote MCP: https://mcp.omophub.com/mcp — confirm endpoint/auth.","https://github.com/omophub/omophub-mcp"),  # weekly-discovery candidate
+  "pgxmcp":     S("Pharmacogenomics Guidelines MCP","clin","registry","CPIC/ClinPGx gene–drug pairs and diplotype→phenotype guidance.","MCP: cyanheads/pharmacogenomics-guidelines-mcp-server — confirm repo.","https://github.com/cyanheads/pharmacogenomics-guidelines-mcp-server"),  # weekly-discovery candidate
+  "openfdamcp": S("openFDA MCP","clin","registry","Drug/device adverse events, labels, approvals, clearances.","MCP: cyanheads/openfda-mcp-server — confirm repo.","https://github.com/cyanheads/openfda-mcp-server"),  # weekly-discovery candidate
   "whoictrp":     S("WHO ICTRP","clin","verified","Cross-registry trial search (incl. non-US/EU).","ICTRP portal via browser.","https://trialsearch.who.int"),
   "omop":         S("OMOP / OHDSI MCP","clin","registry","OMOP common data model / OHDSI analytics.","MCP: OHNLP/omop_mcp."),
   "dicom":        S("DICOM MCP","clin","registry","Query/retrieve DICOM medical imaging.","MCP: ChristianHinge/dicom-mcp."),

@@ -126,3 +126,18 @@ github.com/anthropics/life-sciences · biocontext.ai/registry · github.com/bioc
 github.com/genomoncology/biomcp · github.com/cBioPortal/cbioportal-mcp ·
 github.com/opentargets/open-targets-platform-mcp · github.com/cafferychen777/ChatSpatial ·
 github.com/scmcphub/scmcp · academic.oup.com/nar/article/54/D1/D1/8402365
+
+---
+
+## Weekly discovery candidates — 2026-12-28 (📇 registry-listed, pending review)
+
+- 📇 **GWAS Catalog MCP (official)** (gen) — https://github.com/gwas-catalog/mcp · GWAS Catalog team's own MCP: associations, studies, traits.
+- 📇 **gnomAD MCP** (gen) — https://github.com/cyanheads/gnomad-genetics-mcp-server · Per-ancestry allele frequencies, LoF constraint over gnomAD.
+- 📇 **EBI Search MCP** (gen) — https://github.com/ebi-wp/ebisearch-mcp · Cross-database search over EMBL-EBI biological resources.
+- 📇 **bioRxiv MCP** (lit) — https://github.com/cyanheads/biorxiv-mcp-server · bioRxiv/medRxiv preprint search by DOI, date or keyword over MCP.
+- 📇 **PubMed + EuropePMC MCP** (lit) — https://github.com/cyanheads/pubmed-mcp-server · PubMed & Europe PMC search, full text, MeSH and citations.
+- 📇 **scvi-tools MCP** (comp) — https://github.com/yoseflab/scvi-tools-mcp · Deep probabilistic single-cell omics analysis over MCP.
+- 📇 **openFDA MCP** (clin) — https://github.com/cyanheads/openfda-mcp-server · Drug/device adverse events, labels, approvals, clearances.
+- 📇 **Pharmacogenomics Guidelines MCP** (clin) — https://github.com/cyanheads/pharmacogenomics-guidelines-mcp-server · CPIC/ClinPGx gene–drug pairs and diplotype→phenotype guidance.
+- 📇 **OMOPHub MCP** (clin) — https://github.com/omophub/omophub-mcp · OHDSI OMOP standardized vocabularies: search, map, navigate.
+- 📇 **Folklore Variant Interpretation MCP** (clin) — https://github.com/helena-bioinformatics/folklore-mcp · Clinical variant interpretation, ACMG/AMP evidence and literature.
